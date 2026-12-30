@@ -8,11 +8,14 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.4-EE4C2C?logo=pytorch&logoColor=white)
 ![Diffusers](https://img.shields.io/badge/Diffusers-SDXL%20%2B%20LoRA-FFD21E)
 ![Gradio](https://img.shields.io/badge/Gradio-4.44-F97316)
+[![Model on Hugging Face](https://img.shields.io/badge/Hugging%20Face-model-FFD21E?logo=huggingface&logoColor=white)](https://huggingface.co/VladAndreiLazar28/garfield-sdxl-lora)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-green)](LICENSE)
 
 <img src="docs/images/teaser.jpg" alt="A generated strip: Jon was replaced at work, and Garfield suggests the lasagna industry">
 
 [Thesis (PDF, Romanian)](docs/thesis/thesis.pdf) · [Presentation (PDF, Romanian)](docs/thesis/presentation.pdf) · [Experiments](docs/experiments.md) · [Dataset](docs/dataset.md)
+
+On Hugging Face: [Final model](https://huggingface.co/VladAndreiLazar28/garfield-sdxl-lora) · [Models of the experiments](https://huggingface.co/VladAndreiLazar28/garfield-diffusion-experiments) · [Panel captions](https://huggingface.co/datasets/VladAndreiLazar28/garfield-panel-captions)
 
 </div>
 
@@ -80,13 +83,13 @@ pip install -e .
 
 ## Running the app
 
-The trained weights are not part of this repository. Put the LoRA in `outputs/garfield_sdxl_lora_v3/epoch_5/`, or [train it](#training), then run:
-
 ```bash
-garfield-comic
+garfield-comic --lora-dir VladAndreiLazar28/garfield-sdxl-lora
 ```
 
-The app opens at `http://localhost:7860`. The other models are downloaded at the first start. Use `--lora-dir` for another LoRA folder and `--share` for a public link.
+The app opens at `http://localhost:7860`. The first start downloads the [trained LoRA](https://huggingface.co/VladAndreiLazar28/garfield-sdxl-lora) and the other models. Use `--share` for a public link.
+
+If you [train your own LoRA](#training), give its folder instead, for example `--lora-dir outputs/garfield_sdxl_lora_v3/epoch_5`.
 
 ## Training
 
