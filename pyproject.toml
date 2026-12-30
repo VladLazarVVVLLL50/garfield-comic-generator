@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "garfield-comic-generator"
+version = "1.0.0"
+description = "Garfield-style comic strips generated from a short idea with diffusion models"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Vlad-Andrei Lazar" }]
+keywords = ["diffusion-models", "sdxl", "lora", "comics", "text-to-image"]
+dependencies = [
+    "torch>=2.4",
+    "torchvision>=0.19",
+    "diffusers>=0.31",
+    "transformers>=4.57,<5",
+    "accelerate>=0.34",
+    "peft>=0.13",
+    "safetensors>=0.4.5",
+    "huggingface-hub>=0.34,<1.0",
+    "sentencepiece>=0.2",
+    "numpy",
+    "pyyaml>=6.0",
+    "pillow>=10.0",
+    "tqdm>=4.66",
+    "gradio>=4.44,<5",
+    "fastapi==0.112.2",
+    "starlette==0.38.6",
+]
+
+[project.optional-dependencies]
+dataset = ["requests", "beautifulsoup4", "matplotlib"]
+notebooks = ["jupyter", "matplotlib", "pandas", "scikit-learn", "hdbscan"]
+demos = ["streamlit", "matplotlib", "scipy"]
+
+[project.scripts]
+garfield-comic = "garfield_comic.app:main"
+
+[tool.setuptools.packages.find]
+include = ["garfield_comic*", "garfield_diffusion*"]

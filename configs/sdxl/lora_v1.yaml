@@ -1,0 +1,24 @@
+# SDXL LoRA, version 1: attention layers of the UNet only, constant learning rate,
+# uniform sampling. The rare characters degraded in the later epochs.
+model:
+    pretrained: stabilityai/stable-diffusion-xl-base-1.0
+data:
+    root: data/sdxl_panels
+    metadata: metadata.full.jsonl
+    prompt_column: text
+    resolution: 768
+lora:
+    rank: 32
+    alpha: 32
+train:
+    output_dir: outputs/garfield_sdxl_lora
+    batch_size: 2
+    grad_accum: 4
+    lr: 1.0e-4
+    epochs: 10
+    num_workers: 8
+    seed: 42
+    amp: true
+    save_every_steps: 500
+    max_train_minutes: 690
+    caption_dropout: 0.1

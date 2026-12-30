@@ -1,0 +1,44 @@
+# DDPM on single Garfield panels, 128x128.
+seed: 42
+
+dataset_params:
+  name: garfield_panels_dir
+  root_dir: data/garfield_panels/cluster_1_panels
+  size: 128
+
+diffusion_params:
+  num_timesteps: 1000
+  beta_start: 0.00085
+  beta_end: 0.012
+  schedule: cosine
+
+model_params:
+  im_channels: 3
+  im_size: 128
+  down_channels: [128, 256, 384, 512]
+  mid_channels: [512, 512, 384]
+  down_sample: [true, true, true]
+  t_emb_dim: 512
+  num_down_layers: 2
+  num_mid_layers: 2
+  num_up_layers: 2
+  num_heads: 8
+  num_groups: 32
+  dropout: 0.1
+  attn_stages: [false, false, true, true]
+
+train_params:
+  task_name: outputs/garfield_128_colab
+  batch_size: 32
+  num_epochs: 500
+  num_samples: 1
+  num_grid_rows: 1
+  lr: 1.0e-4
+  weight_decay: 0.01
+  ema_decay: 0.9999
+  grad_clip: 1.0
+  ckpt_name: garfield_128_cuda.pth
+  ema_ckpt_name: garfield_128_cuda_ema.pth
+  num_workers: 8
+  amp: true
+  sample_interval: 25

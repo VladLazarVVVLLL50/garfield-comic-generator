@@ -1,0 +1,19 @@
+# Versions used to train the final SDXL LoRA and to run the app (Python 3.10, CUDA 12.1).
+torch==2.4.1
+torchvision==0.19.1
+diffusers==0.31.0
+transformers>=4.57,<5
+accelerate==0.34.2
+peft==0.13.2
+safetensors>=0.4.5
+huggingface-hub>=0.34,<1.0
+sentencepiece>=0.2.0
+numpy<2.3
+pyyaml>=6.0
+pillow>=10.0
+tqdm>=4.66
+
+# Web app
+gradio==4.44.1
+fastapi==0.112.2
+starlette==0.38.6

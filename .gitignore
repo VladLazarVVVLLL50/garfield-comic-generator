@@ -1,0 +1,70 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Local environment files
+.env
+.env.*
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, checkpoints and generated images
+/data/
+/checkpoints/
+/outputs/
+/samples/
+/figures/
+wandb/
+runs/
+*.log
+
+# SLURM logs
+*.out
+*.err
+
+# Model weights and containers
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.sif
+
+# Local tools
+.hf_cache/
+.gradio/

@@ -1,0 +1,15 @@
+Bootstrap: docker
+From: pytorch/pytorch:2.1.2-cuda11.8-cudnn8-runtime
+
+%post
+    apt-get update && apt-get install -y git
+    python -m pip install --no-cache-dir numpy pyyaml tqdm pillow torchvision==0.16.2
+
+%environment
+    export PYTHONUNBUFFERED=1
+    export HF_HOME=/opt/hf_cache
+    export PYTHONPATH=/workspace
+
+%runscript
+    cd /workspace
+    exec python -m garfield_diffusion.cli.train_ddpm "$@"

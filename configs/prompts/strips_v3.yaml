@@ -1,0 +1,242 @@
+# Test strips for version 3 of the SDXL LoRA: 20 strips that cover all characters.
+# See strips_v2.yaml for the format.
+- name: armchair
+  cast:
+    Garfield: "a fat orange cat"
+  panels:
+    - chars: {Garfield: "sleepy, lying down"}
+      scene: "sitting in a blue armchair"
+    - chars: {Garfield: "surprised, wide-eyed"}
+      scene: "sitting in a blue armchair"
+    - chars: {Garfield: "smug, half-lidded"}
+      scene: "standing and pointing with one paw"
+
+- name: tvnight
+  cast:
+    Garfield: "a fat orange cat"
+  panels:
+    - chars: {Garfield: "bored, half-lidded"}
+      scene: "sitting in a chair, watching TV"
+    - chars: {Garfield: "surprised, wide-eyed"}
+      scene: "sitting in a chair, watching TV"
+    - chars: {Garfield: "smug, half-lidded"}
+      scene: "sitting on a blue couch"
+
+- name: bedtime
+  cast:
+    Garfield: "a fat orange cat"
+  panels:
+    - chars: {Garfield: "sleepy, content"}
+      scene: "lying on a blue couch"
+    - chars: {Garfield: "sleepy, lying down"}
+      scene: "hugging a teddy bear"
+    - chars: {Garfield: "sleepy, lying down"}
+      scene: "sleeping in a bed"
+
+- name: morning
+  cast:
+    Jon: "a man with curly brown hair"
+  panels:
+    - chars: {Jon: "bored, hand on chin"}
+      scene: "sitting at the kitchen table"
+    - chars: {Jon: "surprised, wide-eyed"}
+      scene: "standing at a counter"
+    - chars: {Jon: "annoyed, tired"}
+      scene: "sitting at the kitchen table"
+
+- name: breakfast
+  cast:
+    Garfield: "a fat orange cat"
+    Jon: "a man with curly brown hair"
+  panels:
+    - chars: {Jon: "bored, hand on chin", Garfield: "sleepy, unimpressed"}
+      scene: "sitting at the table"
+    - chars: {Jon: "annoyed", Garfield: "surprised, wide-eyed"}
+      scene: "Jon pointing at Garfield"
+    - chars: {Jon: "smug, half-lidded", Garfield: "smug, half-lidded"}
+      scene: "sitting at the table"
+
+- name: slapstick
+  cast:
+    Garfield: "a fat orange cat"
+    Jon: "a man with curly brown hair"
+  panels:
+    - chars: {Garfield: "sleepy, lying down", Jon: "bored, unimpressed"}
+      scene: "Jon standing, Garfield lying on floor"
+    - chars: {Garfield: "surprised, wide-eyed", Jon: "annoyed"}
+      scene: "Jon leaning over Garfield who is lying on the floor"
+    - chars: {Garfield: "smug, half-lidded", Jon: "bored, unimpressed"}
+      scene: "Jon standing, Garfield lying on floor"
+
+- name: argue
+  cast:
+    Garfield: "a fat orange cat"
+    Jon: "a man with curly brown hair"
+  panels:
+    - chars: {Garfield: "bored, half-lidded", Jon: "smug, half-lidded"}
+      scene: "sitting at the kitchen table"
+    - chars: {Garfield: "surprised, wide-eyed", Jon: "surprised, wide-eyed"}
+      scene: "Garfield pointing at Jon"
+    - chars: {Garfield: "smug, half-lidded", Jon: "bored, unimpressed"}
+      scene: "sitting at the kitchen table"
+
+- name: newspaper
+  cast:
+    Garfield: "a fat orange cat"
+    Odie: "a yellow dog with long floppy brown ears"
+  panels:
+    - chars: {Garfield: "bored, unimpressed", Odie: "curious, looking up"}
+      scene: "sitting at a table with a paper"
+    - chars: {Garfield: "smug, half-lidded", Odie: "excited, tongue out"}
+      scene: "Garfield pointing at Odie"
+    - chars: {Garfield: "smug, half-lidded", Odie: "excited, drooling"}
+      scene: "sitting at a table with a paper"
+
+- name: fetch
+  cast:
+    Garfield: "a fat orange cat"
+    Odie: "a yellow dog with long floppy brown ears"
+  panels:
+    - chars: {Garfield: "bored, half-lidded", Odie: "excited, panting"}
+      scene: "sitting on the floor"
+    - chars: {Garfield: "smug, half-lidded", Odie: "excited, tongue out"}
+      scene: "Garfield standing, Odie sitting with tongue out"
+    - chars: {Garfield: "smug, half-lidded", Odie: "wide-eyed, curious"}
+      scene: "sitting on the floor facing each other"
+
+- name: backyard
+  cast:
+    Garfield: "a fat orange cat"
+    Odie: "a yellow dog with long floppy brown ears"
+  panels:
+    - chars: {Garfield: "sleepy, content", Odie: "curious, attentive"}
+      scene: "sitting on the grass"
+    - chars: {Garfield: "surprised, wide-eyed", Odie: "excited, barking"}
+      scene: "sitting on the grass"
+    - chars: {Garfield: "smug, half-lidded", Odie: "excited, tongue out"}
+      scene: "sitting on the grass"
+
+- name: fence
+  cast:
+    Garfield: "a fat orange cat"
+    Arlene: "a pink cat with red lips"
+  panels:
+    - chars: {Garfield: "smug, half-lidded", Arlene: "smiling, tongue out"}
+      scene: "sitting on a fence"
+    - chars: {Garfield: "surprised, wide-eyed", Arlene: "surprised, mouth open"}
+      scene: "sitting on a fence"
+    - chars: {Garfield: "bored, half-lidded", Arlene: "smug, half-lidded"}
+      scene: "sitting on a fence"
+
+- name: brickwall
+  cast:
+    Garfield: "a fat orange cat"
+    Arlene: "a pink cat with red lips"
+  panels:
+    - chars: {Garfield: "smug, half-lidded", Arlene: "bored, half-lidded"}
+      scene: "sitting on a brick wall"
+    - chars: {Garfield: "surprised, wide-eyed", Arlene: "annoyed, smirking"}
+      scene: "sitting on a brick wall"
+    - chars: {Garfield: "smug, half-lidded", Arlene: "smug, half-lidded"}
+      scene: "sitting on a brick wall"
+
+- name: kitten
+  cast:
+    Garfield: "a fat orange cat"
+    Nermal: "a small grey kitten"
+  panels:
+    - chars: {Garfield: "bored, unimpressed", Nermal: "wide-eyed, curious"}
+      scene: "sitting on the floor"
+    - chars: {Garfield: "surprised, wide-eyed", Nermal: "surprised, wide-eyed"}
+      scene: "sitting on the floor facing each other"
+    - chars: {Garfield: "smug, half-lidded", Nermal: "wide-eyed, curious"}
+      scene: "sitting on the floor"
+
+- name: date
+  cast:
+    Jon: "a man with curly brown hair"
+    Liz: "a woman with black hair and red lips"
+  panels:
+    - chars: {Jon: "smug, self-satisfied", Liz: "bored, unimpressed"}
+      scene: "standing at a counter"
+    - chars: {Jon: "surprised, wide-eyed", Liz: "surprised, mouth open"}
+      scene: "standing facing each other"
+    - chars: {Jon: "annoyed", Liz: "annoyed, lips pursed"}
+      scene: "standing at a counter"
+
+- name: faceoff
+  cast:
+    Jon: "a man with curly brown hair"
+    Liz: "a woman with black hair and red lips"
+  panels:
+    - chars: {Jon: "bored, hand on chin", Liz: "smug, half-lidded"}
+      scene: "standing facing each other"
+    - chars: {Jon: "surprised, wide-eyed", Liz: "annoyed, mouth open"}
+      scene: "standing facing each other"
+    - chars: {Jon: "annoyed, tired", Liz: "smiling, confident"}
+      scene: "standing at a counter"
+
+- name: clinic
+  cast:
+    Garfield: "a fat orange cat"
+    Liz: "a woman with black hair and red lips"
+  panels:
+    - chars: {Garfield: "bored, unimpressed", Liz: "smiling, confident"}
+      scene: "sitting at the table"
+    - chars: {Garfield: "surprised, wide-eyed", Liz: "surprised, mouth open"}
+      scene: "sitting at the table"
+    - chars: {Garfield: "smug, half-lidded", Liz: "annoyed, lips pursed"}
+      scene: "sitting at the table"
+
+- name: walkies
+  cast:
+    Jon: "a man with curly brown hair"
+    Odie: "a yellow dog with long floppy brown ears"
+  panels:
+    - chars: {Jon: "bored, unimpressed", Odie: "excited, panting"}
+      scene: "sitting on the floor"
+    - chars: {Jon: "surprised, wide-eyed", Odie: "excited, barking"}
+      scene: "sitting on the floor"
+    - chars: {Jon: "annoyed", Odie: "excited, tongue out"}
+      scene: "sitting on the floor facing each other"
+
+- name: nap
+  cast:
+    Garfield: "a fat orange cat"
+  panels:
+    - chars: {Garfield: "bored, unimpressed"}
+      scene: "sitting on a blue couch"
+    - chars: {Garfield: "surprised, wide-eyed"}
+      scene: "sitting on a blue couch"
+    - chars: {Garfield: "sleepy, content"}
+      scene: "lying on a blue couch"
+
+- name: visitor
+  cast:
+    Garfield: "a fat orange cat"
+    Jon: "a man with curly brown hair"
+    Odie: "a yellow dog with long floppy brown ears"
+  panels:
+    - chars: {Jon: "bored, hand on chin", Garfield: "sleepy, unimpressed"}
+      scene: "sitting at the table"
+    - chars: {Jon: "smug, half-lidded", Garfield: "bored, unimpressed"}
+      scene: "sitting at the table"
+    - chars: {Jon: "surprised, wide-eyed", Garfield: "surprised, wide-eyed",
+              Odie: "excited, barking"}
+      scene: "sitting at the table"
+      guest: true
+
+- name: couch
+  cast:
+    Garfield: "a fat orange cat"
+    Jon: "a man with curly brown hair"
+    Liz: "a woman with black hair and red lips"
+  panels:
+    - chars: {Jon: "bored, unimpressed", Garfield: "bored, unimpressed"}
+      scene: "sitting on a couch"
+    - chars: {Jon: "smug, half-lidded", Garfield: "smug, half-lidded"}
+      scene: "sitting on a couch"
+    - chars: {Jon: "surprised, wide-eyed", Liz: "surprised, mouth open",
+              Garfield: "surprised, wide-eyed"}
+      scene: "sitting on a couch"
+      guest: true

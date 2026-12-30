@@ -1,0 +1,23 @@
+# LoRA for Stable Diffusion 1.5 on whole strips (1088x320).
+model:
+    pretrained: stable-diffusion-v1-5/stable-diffusion-v1-5
+data:
+    root: data/sd_dataset
+    metadata: metadata.jsonl
+    prompt_column: text
+    resolution: [1088, 320]
+lora:
+    rank: 32
+    alpha: 32
+train:
+    output_dir: outputs/garfield_sd_lora_r32
+    batch_size: 4
+    grad_accum: 2
+    lr: 1.0e-4
+    epochs: 30
+    num_workers: 4
+    seed: 42
+    amp: true
+    save_every_steps: 500
+    max_train_minutes: 680
+    caption_dropout: 0.1

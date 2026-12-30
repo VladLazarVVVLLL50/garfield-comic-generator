@@ -1,0 +1,37 @@
+# Strips of the consistency figure in the thesis. The scene is the same in all panels of a
+# strip, so only the facial expressions should change. See strips_v2.yaml for the format.
+- name: table
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+    Jon: "a man with reddish-brown hair"
+  panels:
+    - chars: {Jon: "wide-eyed, smiling", Garfield: "half-lidded, neutral"}
+      scene: "sitting at a kitchen table"
+    - chars: {Jon: "wide-eyed, open", Garfield: "wide-eyed, open"}
+      scene: "sitting at a kitchen table"
+    - chars: {Jon: "half-lidded, angry", Garfield: "half-lidded, neutral"}
+      scene: "sitting at a kitchen table"
+
+- name: fence
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+    Arlene: "a slim pink cat with red lips"
+  panels:
+    - chars: {Garfield: "half-lidded, neutral", Arlene: "wide-eyed, smiling"}
+      scene: "sitting on a wooden fence"
+    - chars: {Garfield: "wide-eyed, open", Arlene: "wide-eyed, smiling"}
+      scene: "sitting on a wooden fence"
+    - chars: {Garfield: "half-lidded, smiling", Arlene: "half-lidded, neutral"}
+      scene: "sitting on a wooden fence"
+
+- name: talk
+  cast:
+    Jon: "a man with reddish-brown hair"
+    Liz: "a woman with straight black hair"
+  panels:
+    - chars: {Jon: "wide-eyed, smiling", Liz: "half-lidded, neutral"}
+      scene: "standing at a counter"
+    - chars: {Jon: "wide-eyed, open", Liz: "wide-eyed, open"}
+      scene: "standing at a counter"
+    - chars: {Jon: "half-lidded, angry", Liz: "half-lidded, neutral"}
+      scene: "standing at a counter"

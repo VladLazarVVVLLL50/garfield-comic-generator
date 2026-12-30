@@ -1,0 +1,37 @@
+# SDXL LoRA, version 3 (used by the app): same recipe as version 2, trained on captions
+# with the closed menu of facial expressions.
+model:
+    pretrained: stabilityai/stable-diffusion-xl-base-1.0
+data:
+    root: data/sdxl_panels
+    metadata: metadata.full.jsonl
+    prompt_column: text
+    resolution: 768
+    crop_resize: 806             # resize to 806, then random crop to 768
+lora:
+    rank: 32                     # UNet attention layers
+    alpha: 32
+    text_encoder_rank: 8         # both text encoders
+    text_encoder_alpha: 8
+train:
+    output_dir: outputs/garfield_sdxl_lora_v3
+    batch_size: 2                # effective batch size 8 with grad_accum
+    grad_accum: 4
+    lr: 1.0e-4                   # cosine decay to 0
+    te_lr: 5.0e-6                # text encoders
+    lr_warmup_steps: 200
+    snr_gamma: 5.0               # Min-SNR loss weighting
+    balance_cap: 15              # panels with rare characters are drawn up to 15 times more often
+    max_grad_norm: 1.0
+    epochs: 6
+    num_workers: 8
+    seed: 42
+    amp: true
+    save_every_steps: 500
+    max_train_minutes: 690       # save and stop; run again to resume
+    caption_dropout: 0.1
+    sample_every_epoch: true     # preview panels after each epoch
+    sample_prompt_file: configs/prompts/cast_battery.txt
+    sample_max_prompts: 6
+    sample_steps: 20
+    sample_guidance: 7.0

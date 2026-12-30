@@ -1,0 +1,21 @@
+Bootstrap: docker
+From: pytorch/pytorch:2.1.2-cuda11.8-cudnn8-runtime
+
+%post
+    apt-get update && apt-get install -y --no-install-recommends git
+    rm -rf /var/lib/apt/lists/*
+
+    pip install --no-cache-dir \
+        transformers==4.45.2 \
+        tokenizers==0.20.3 \
+        accelerate==0.34.2 \
+        safetensors==0.4.5 \
+        sentencepiece==0.2.0 \
+        huggingface_hub==0.25.2 \
+        pillow \
+        tqdm
+
+%environment
+    export PYTHONUNBUFFERED=1
+    export HF_HOME=/opt/hf_cache
+    export PYTHONPATH=/workspace

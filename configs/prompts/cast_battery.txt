@@ -1,0 +1,15 @@
+# Fixed prompts used to compare checkpoints of the SDXL LoRA (one per line).
+# One character
+grfld, Garfield, a fat orange cat, with half-lidded eyes and neutral; lounging on a blue armchair next to an empty plate
+grfld, Jon, a man with curly brown hair, with half-lidded eyes and angry; standing in the kitchen holding a coffee mug
+grfld, Odie, a yellow dog with long floppy brown ears, with wide eyes and open mouth; tongue out, panting on the living room floor
+grfld, Liz, a woman with black hair and red lips, with wide eyes and smiling; standing in the vet clinic
+grfld, Arlene, a pink cat with red lips, with wide eyes and smiling; sitting on a wooden fence at night
+grfld, Nermal, a small grey kitten, with wide eyes and neutral; sitting on the living room floor
+# Several characters
+grfld, Garfield, a fat orange cat, with half-lidded eyes and neutral; Jon, a man with curly brown hair, with half-lidded eyes and angry; sitting together on a blue couch
+grfld, Garfield, a fat orange cat, with half-lidded eyes and neutral; Odie, a yellow dog with long floppy brown ears, with wide eyes and open mouth; sitting side by side on the living room floor
+grfld, Garfield, a fat orange cat, with half-lidded eyes and neutral; Arlene, a pink cat with red lips, with wide eyes and smiling; sitting on a wooden fence facing each other
+grfld, Garfield, a fat orange cat, with half-lidded eyes and angry; Nermal, a small grey kitten, with wide eyes and neutral; facing each other on the living room floor
+grfld, Jon, a man with curly brown hair, with wide eyes and smiling; Liz, a woman with black hair and red lips, with wide eyes and smiling; sitting at a restaurant table
+grfld, Garfield, a fat orange cat, with half-lidded eyes and neutral; Jon, a man with curly brown hair, with wide eyes and smiling; Odie, a yellow dog with long floppy brown ears, with wide eyes and open mouth; all three together on the living room couch

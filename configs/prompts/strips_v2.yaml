@@ -1,0 +1,114 @@
+# Test strips for version 2 of the SDXL LoRA.
+#
+# cast    fixed description of every character, repeated in all panels
+# chars   characters present in the panel and their expressions
+# scene   action and place
+# guest   true: the panel does not share its content with the others
+- name: coffee
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+    Jon: "a man with reddish-brown hair"
+  panels:
+    - chars: {Jon: "bored, hand on chin", Garfield: "sleepy, eyes half-closed"}
+      scene: "sitting at the table, holding a green mug"
+    - chars: {Jon: "annoyed, pointing finger", Garfield: "surprised, wide-eyed"}
+      scene: "Jon pointing at Garfield"
+    - chars: {Jon: "angry, shouting", Garfield: "smug, half-lidded"}
+      scene: "Jon leaning over Garfield"
+
+- name: armchair
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+  panels:
+    - chars: {Garfield: "bored, eyes half-closed"}
+      scene: "lying on a blue armchair"
+    - chars: {Garfield: "surprised, wide-eyed"}
+      scene: "sitting in a blue armchair"
+    - chars: {Garfield: "smug, half-lidded"}
+      scene: "standing and pointing with one paw"
+
+- name: paper
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+    Odie: "a yellow dog with long brown ears"
+  panels:
+    - chars: {Garfield: "bored, unimpressed", Odie: "curious, looking up"}
+      scene: "sitting at a table with a paper"
+    - chars: {Garfield: "annoyed, pointing finger", Odie: "surprised, tongue out"}
+      scene: "Garfield pointing at Odie"
+    - chars: {Garfield: "smug, half-lidded", Odie: "excited, tongue out"}
+      scene: "sitting at a table with a paper"
+
+- name: floor
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+    Odie: "a yellow dog with long brown ears"
+  panels:
+    - chars: {Garfield: "bored, arms crossed", Odie: "excited, panting"}
+      scene: "sitting on the floor"
+    - chars: {Garfield: "annoyed, arms crossed", Odie: "excited, tongue out"}
+      scene: "Garfield standing, Odie sitting with tongue out"
+    - chars: {Garfield: "smug, half-lidded", Odie: "wide-eyed, curious"}
+      scene: "sitting on the floor"
+
+- name: date
+  cast:
+    Jon: "a man with reddish-brown hair"
+    Liz: "a woman with straight black hair"
+  panels:
+    - chars: {Jon: "excited, grinning", Liz: "bored, unimpressed"}
+      scene: "standing at a counter"
+    - chars: {Jon: "surprised, wide-eyed", Liz: "shocked, mouth open"}
+      scene: "standing facing each other"
+    - chars: {Jon: "angry, shouting", Liz: "annoyed, lips pursed"}
+      scene: "standing at a counter"
+
+- name: fence
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+    Arlene: "a slim pink cat with red lips"
+  panels:
+    - chars: {Garfield: "smug, half-lidded", Arlene: "smiling, tongue out"}
+      scene: "sitting on a fence"
+    - chars: {Garfield: "surprised, wide-eyed", Arlene: "surprised, mouth open"}
+      scene: "sitting on a fence"
+    - chars: {Garfield: "bored, arms crossed", Arlene: "smug, half-lidded"}
+      scene: "sitting on a fence"
+
+- name: kitten
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+    Nermal: "a small wide-eyed grey kitten"
+  panels:
+    - chars: {Garfield: "bored, unimpressed", Nermal: "wide-eyed, curious"}
+      scene: "sitting on the floor"
+    - chars: {Garfield: "annoyed, pointing finger", Nermal: "surprised, wide-eyed"}
+      scene: "sitting on the floor facing each other"
+    - chars: {Garfield: "smug, half-lidded", Nermal: "wide-eyed, surprised"}
+      scene: "sitting on the floor"
+
+- name: bedtime
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+  panels:
+    - chars: {Garfield: "sleepy, eyes half-closed"}
+      scene: "lying in bed holding a teddy bear"
+    - chars: {Garfield: "sleepy, content"}
+      scene: "hugging a teddy bear"
+    - chars: {Garfield: "sleepy, lying down"}
+      scene: "sleeping in a bed with a teddy bear"
+
+- name: visitor
+  cast:
+    Garfield: "a fat orange cat with black stripes"
+    Jon: "a man with reddish-brown hair"
+    Odie: "a yellow dog with long brown ears"
+  panels:
+    - chars: {Jon: "bored, hand on chin", Garfield: "sleepy, unimpressed"}
+      scene: "sitting at the table"
+    - chars: {Jon: "smug, half-lidded", Garfield: "bored, unimpressed"}
+      scene: "sitting at the table"
+    - chars: {Jon: "surprised, mouth open", Garfield: "surprised, wide-eyed",
+              Odie: "excited, barking"}
+      scene: "sitting at the table"
+      guest: true

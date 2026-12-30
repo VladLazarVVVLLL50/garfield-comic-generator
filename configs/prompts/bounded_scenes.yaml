@@ -1,0 +1,37 @@
+# Scenes with several characters for the Bounded Attention experiment.
+#
+# Every subject has a clause, which must appear word for word in the prompt, and a box
+# (x0, y0, x1, y1), normalized to [0, 1] with the origin in the top left corner.
+- name: garfield_odie
+  prompt: "grfld, Garfield, a fat orange cat with black stripes, looks bored, unimpressed; Odie, a yellow dog with long brown ears, looks excited, tongue out; sitting side by side on the living room floor"
+  subjects:
+    - clause: "Garfield, a fat orange cat with black stripes, looks bored, unimpressed"
+      box: [0.04, 0.28, 0.48, 0.96]
+    - clause: "Odie, a yellow dog with long brown ears, looks excited, tongue out"
+      box: [0.52, 0.28, 0.96, 0.96]
+
+- name: garfield_arlene
+  prompt: "grfld, Garfield, a fat orange cat with black stripes, looks bored, half-lidded; Arlene, a slim pink cat with red lips, looks smiling, confident; sitting on a wooden fence facing each other"
+  subjects:
+    - clause: "Garfield, a fat orange cat with black stripes, looks bored, half-lidded"
+      box: [0.06, 0.30, 0.47, 0.92]
+    - clause: "Arlene, a slim pink cat with red lips, looks smiling, confident"
+      box: [0.53, 0.30, 0.94, 0.92]
+
+- name: garfield_nermal
+  prompt: "grfld, Garfield, a fat orange cat with black stripes, looks annoyed, jealous; Nermal, a small wide-eyed grey kitten, looks cute, wide-eyed; Garfield glaring at Nermal on the living room floor"
+  subjects:
+    - clause: "Garfield, a fat orange cat with black stripes, looks annoyed, jealous"
+      box: [0.05, 0.20, 0.52, 0.95]
+    - clause: "Nermal, a small wide-eyed grey kitten, looks cute, wide-eyed"
+      box: [0.58, 0.45, 0.92, 0.95]
+
+- name: trio
+  prompt: "grfld, Garfield, a fat orange cat with black stripes, looks smug, half-lidded; Jon, a man with reddish-brown hair, looks cheerful, smiling; Odie, a yellow dog with long brown ears, looks happy, tongue out; all three together on the living room couch"
+  subjects:
+    - clause: "Garfield, a fat orange cat with black stripes, looks smug, half-lidded"
+      box: [0.04, 0.40, 0.34, 0.95]
+    - clause: "Jon, a man with reddish-brown hair, looks cheerful, smiling"
+      box: [0.36, 0.10, 0.66, 0.95]
+    - clause: "Odie, a yellow dog with long brown ears, looks happy, tongue out"
+      box: [0.68, 0.40, 0.96, 0.95]
